@@ -1,6 +1,6 @@
 <div align="center">
 
-<a href="https://rafaam11.github.io/en/"><img src="assets/banner-3d.gif" width="960" alt="3D scene: a ceiling-mounted optical tracker follows a patient reference marker and a navigation pointer while a HoloLens overlay is registered on the head" /></a>
+<a href="https://rafaam11.github.io/en/"><img src="assets/banner-3d.gif" width="960" alt="Rotating 3D phantom demonstration with an optical tracker, tracked tool and navigation workstation" /></a>
 
 ### Jinmin Kim — Robotics & Computer Vision R&D Engineer
 
@@ -13,7 +13,7 @@ Optical tracking · 3D registration · Surgical navigation · XR · Robot and vi
 
 ## Projects
 
-Each image is a 3D figure from the portfolio; open a case to rotate it.
+The banner and eight project illustrations are rendered from interactive 3D scenes. Open a case to rotate the model.
 
 | | Project | Tools |
 |:---:|:---|:---|
